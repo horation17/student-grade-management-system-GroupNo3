@@ -116,11 +116,38 @@ public class FinalProject {
 	
 	
 	//METHOD 3 -- find a student grade
+	// have the user enter a name, store that name as a variable
+	// loop thru the student names and see if the names == the user inputs
+	// if it does then print the student grade and n ame
 	public static void findStudentGrade(String[] names, int[] grades, int count) {
-		// have the user enter a name, store that name as a variable
-		// loop thru the student names and see if the names == the user inputs
-		// if it does then print the student grade and n ame
-		
+
+		// check if there are any students
+		if (count == 0) {
+			System.out.println("No student records found.");
+			return;
+		}
+
+		// user inputs name, store as variable
+		Scanner input = new Scanner(System.in);
+		System.out.print("Enter student name: ");
+		String searchName = input.nextLine().trim();
+
+		// use for loop and .equalsIgnoreCase() to compare student names to user input
+		boolean found = false;
+		for (int i = 0; i < count; i++) {
+			if (names[i].equalsIgnoreCase(searchName)) {
+
+				// print student name and grade 
+				System.out.println(names[i] + "'s Grade: " + grades[i]);
+				found = true;
+				break;
+			}
+		}
+
+		// if no names are found, print "Student not found."
+		if (!found) {
+			System.out.println("Student not found.");
+		}
 	}
 	
 	
