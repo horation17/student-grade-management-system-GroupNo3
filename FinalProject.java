@@ -109,10 +109,20 @@ public class FinalProject {
 	
 	//METHOD 2  -- displayAllStudents
 	public static void displayAllStudents(String[] names, int[] grades, int count) {
-		
-		// use a loop to print out the names and grades
-		
-	}
+
+		// Check if there are any students
+		if (count == 0) {
+			System.out.println("No student records found.");
+			return;
+		}
+
+		System.out.println("List of Students and Grades:");
+
+		// Display each student and grade
+		for (int i = 0; i < count; i++) {
+			System.out.println(names[i] + " - " + grades[i]);
+		}
+	}	
 	
 	
 	//METHOD 3 -- find a student grade
@@ -153,10 +163,24 @@ public class FinalProject {
 	
 	//Method 4 -- calculate the class average 
 	public static void calculateClassAverage(int[] grades, int count) {
-		
-		// loop thru to add all the grades to a counting variable, and then divide that variable by the overall count of students
-		//then print that
-		
+
+		// Check if there are any students
+		if (count == 0) {
+			System.out.println("No student records found.");
+			return;
+		}
+
+		int total = 0;
+
+		// Add all student grades
+		for (int i = 0; i < count; i++) {
+			total += grades[i];
+		}
+
+		// Calculate average using decimal division
+		double average = (double) total / count;
+
+		System.out.println("Class Average: " + average);
 	}
 	
 	//Method 5 -- find the highest and lowest grades
