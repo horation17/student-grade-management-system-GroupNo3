@@ -63,7 +63,7 @@ public class FinalProject {
 		}
 	
 		
-	}                 // ------------------- MAIN ENDS HERE -------------------------  , what follows after are the methods.
+	}                 // ------------------- MAIN ENDS HERE ----------  , what follows after are the methods.
 	
 	
 	
