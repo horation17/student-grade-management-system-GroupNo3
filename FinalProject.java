@@ -19,6 +19,7 @@ public class FinalProject {
 		int choice = 0;                                                               //this stores the users menu choice
 		
 		while(choice != 6) {	                                                      // THIS IS THE PART OF THE PROGRAM THAT LOOPS THRU THE MENU FOR THE USER TO CALL AND USE THE METHODS
+		System.out.println(" "); 
 		System.out.println("Welcome to the Student Grade Management System");
 		System.out.println("1. Add a Student and a Grade");
 		System.out.println("2. Display all students and grades.");
