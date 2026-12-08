@@ -183,16 +183,38 @@ public class FinalProject {
 		System.out.println("Class Average: " + average);
 	}
 	
+
+
 	//Method 5 -- find the highest and lowest grades
 	public static void findHighestAndLowestGrades(String[] names, int[] grades, int count) {
-		
-		// loop thru the name and grades, use a variable to store the name and grade. use conditional to see if its smaller than the previous grade, if so it becomes the new lowest. 
-		// do the same thing fro the higher grade, loop thryu the grades and store the name and grade, if it's higher than the previous it becomes the highest grade.
-		// finally, print your lowest and highest grade
-		
+
+		// Check if there are any students
+		if (count == 0) {
+			System.out.println("No student records found.");
+			return;
+		}
+
+		int highestGrade = grades[0];
+		String highestName = names[0];
+
+		int lowestGrade = grades[0];
+		String lowestName = names[0];
+
+		// Loop through remaining students to find highest and lowest grades
+		for (int i = 1; i < count; i++) {
+			if (grades[i] > highestGrade) {
+				highestGrade = grades[i];
+				highestName = names[i];
+			}
+			if (grades[i] < lowestGrade) {
+				lowestGrade = grades[i];
+				lowestName = names[i];
+			}
+		}
+
+		System.out.println("Highest Grade: " + highestName + " - " + highestGrade);
+		System.out.println("Lowest Grade: " + lowestName + " - " + lowestGrade);
 	}
-	
-	
 	
 	
 
